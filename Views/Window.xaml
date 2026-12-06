@@ -1,0 +1,67 @@
+﻿<controls:ProWindow x:Class="cutapitud_2.Views.Window"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:controls="clr-namespace:ArcGIS.Desktop.Framework.Controls;assembly=ArcGIS.Desktop.Framework"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:extensions="clr-namespace:ArcGIS.Desktop.Extensions;assembly=ArcGIS.Desktop.Extensions"
+        xmlns:viewmodels1="clr-namespace:cutapitud_2.ViewModels"
+        mc:Ignorable="d" Height="234" Width="506"
+        WindowStartupLocation="CenterOwner" Title="CutAptitud"
+    >
+    <controls:ProWindow.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <extensions:DesignOnlyResourceDictionary Source="pack://application:,,,/ArcGIS.Desktop.Framework;component\Themes\Default.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </controls:ProWindow.Resources>
+    <Grid Margin="0,205,0,6" UseLayoutRounding="True">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="11*"/>
+            <ColumnDefinition Width="108*"/>
+            <ColumnDefinition Width="32*"/>
+            <ColumnDefinition Width="104*"/>
+            <ColumnDefinition Width="165*"/>
+            <ColumnDefinition Width="75*"/>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="1" Grid.ColumnSpan="5" HorizontalAlignment="Left" Height="195" Margin="11,-198,0,0" VerticalAlignment="Top" Width="461">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="26*"/>
+                <ColumnDefinition Width="378*"/>
+                <ColumnDefinition Width="48*"/>
+                <ColumnDefinition Width="9*"/>
+            </Grid.ColumnDefinitions>
+            <Label Margin="7,11,0,136" Content="Polígono Interés:" HorizontalAlignment="Left" Width="116" Grid.ColumnSpan="2" />
+            <Label Margin="9,42,0,0" Content="GDB Salida &#xD;&#xA;Resultados:" HorizontalAlignment="Left" Width="112" Height="41" VerticalAlignment="Top" Grid.ColumnSpan="2" />
+            <Button x:Name="generar_recorte" Style="{DynamicResource Esri_Button}" Content="Generar Recorte" ToolTip="Generar Recorte" Margin="235,158,24,3" Command="{Binding generar_recorte}" FontWeight="Bold" FontSize="15"  Grid.Column="1" Grid.ColumnSpan="2">
+            </Button>
+            <Button x:Name="guardar_resultado" Style="{DynamicResource Esri_Button}" Content="..." ToolTip="Selecionar Carpeta Resultados" Margin="4,44,0,122" RenderTransformOrigin="-0.037,0.711" Grid.Column="2" Command="{Binding guardar_resultado, Mode=OneWay}" HorizontalAlignment="Center" Width="12"/>
+            <GroupBox Margin="0,88,0,42" Header="Seleccione Grupo de Información Agropecuaria a Consultar" Grid.ColumnSpan="3">
+                <Grid HorizontalAlignment="Left" Width="452">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="17"/>
+                        <ColumnDefinition Width="83"/>
+                        <ColumnDefinition Width="92*"/>
+                        <ColumnDefinition Width="193*"/>
+                        <ColumnDefinition Width="67*"/>
+                    </Grid.ColumnDefinitions>
+                    <CheckBox x:Name="Frontera_Agricola" Grid.Column="1" Content="Frontera Agrícola" HorizontalAlignment="Left" Height="24" Margin="0,0,0,-8" Grid.Row="5" VerticalAlignment="Bottom" Width="129" Grid.ColumnSpan="2" IsChecked="{Binding FronteraAgricolaChecked, Mode=TwoWay}"/>
+                    <CheckBox x:Name="Top_10" Grid.Column="2" Content="Zonificaciones" HorizontalAlignment="Left" Height="24" Margin="53,0,0,-8" Grid.Row="5" VerticalAlignment="Bottom" Width="129" Grid.ColumnSpan="2" IsChecked="{Binding Top10Checked, Mode=TwoWay}" Checked="Top_10_Checked"/>
+                    <CheckBox x:Name="Seguridad_Alimentaria" Grid.Column="3" Content="Seguridad Alimentaria" HorizontalAlignment="Left" Height="24" Margin="90,0,0,-8" Grid.Row="5" VerticalAlignment="Bottom" Width="149" Grid.ColumnSpan="2" IsChecked="{Binding SeguridadAlimentariaChecked, Mode=TwoWay}"/>
+                </Grid>
+            </GroupBox>
+            <ComboBox x:Name="myComboBox" Grid.Column="1" HorizontalAlignment="Left" Height="24" Margin="102,11,0,0" VerticalAlignment="Top" Width="275"/>
+            <TextBox x:Name="ruta_gdb_salida" Grid.Column="1" Margin="0,45,1,0" TextWrapping="Wrap" Text="{Binding ruta_gdb_salida, Mode= Twoway, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Top" Height="28" HorizontalAlignment="Right" Width="275"/>
+        </Grid>
+    </Grid>
+</controls:ProWindow>

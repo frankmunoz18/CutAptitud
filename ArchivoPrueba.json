@@ -1,0 +1,43 @@
+{
+  "FronteraAgricola": {
+    "UrlFA2025": "C:\\CutAptitud_2\\Pruebas\\Frontera_Agricola_Jun2025.gdb\\Frontera_Agricola_Jun2025"
+  },
+    "Zonificaciones": {
+        "URLAvicultura": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Avicultura_Dpto_Nov2016",
+        "URLCachama": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Cachama_Febrero2018",
+        "URLCafe": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Cafe_Dic2020",
+        "URLCanaPanelera": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_CanaPanelera_Oct2020",
+        "URLCaprinos": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Caprinos_Oct2022",
+        "URLCarneBovina": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Carne_Bovina_Dic2019",
+        "URLCarneOvina": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Carne_Ovina_Jul2023",
+        "URLCebollaBulbo": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_CebollaBulboS1_Dic2019",
+        "URLEspeciesNativas": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_EspeciesNativas_Febrero2018",
+        "URLForestal": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Forestal_2014_corregida",
+        "URLFresa": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Fresa_Dic2019",
+        "URLLecheBovina": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Leche_Bovina_Dic2019",
+        "URLMaizTradicional": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Maiz_Tradicional_Sep2022",
+        "URLPapaDiacolCapiro": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Papa_DiacolCapiroS1_Dic2019",
+        "URLPastoKikuyo": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_PastoKikuyo_Sept2019",
+        "URLPCBocachico": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_PCBocachico_Dpto_Mayo2018",
+        "URLPimenton": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\aptitud_pimenton_dic2019",
+        "URLPorcicola": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\aptitud_porcicola_dic2019",
+        "URLTrucha": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Trucha_Febrero2018"
+    },
+    "SeguidadAlimentaria": {
+        "URLAvicultura": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Avicultura_Dpto_Nov2016",
+        "URLCachama": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Cachama_Febrero2018",
+        "URLCafe": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Cafe_Dic2020",
+        "URLCanaPanelera": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_CanaPanelera_Oct2020",
+        "URLCaprinos": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Caprinos_Oct2022",
+        "URLCarneBovina": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Carne_Bovina_Dic2019",
+        "URLCarneOvina": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Carne_Ovina_Jul2023",
+        "URLCebollaBulbo": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_CebollaBulboS1_Dic2019",
+        "URLEspeciesNativas": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_EspeciesNativas_Febrero2018",
+        "URLFresa": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Fresa_Dic2019",
+        "URLLecheBovina": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Leche_Bovina_Dic2019",
+        "URLMaizTradicional": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Maiz_Tradicional_Sep2022",
+        "URLPapaDiacolCapiro": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_Papa_DiacolCapiroS1_Dic2019",
+        "URLPCBocachico": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\Aptitud_PCBocachico_Dpto_Mayo2018",
+        "URLPimenton": "C:\\CutAptitud_2\\Pruebas\\Zonificaciones.gdb\\aptitud_pimenton_dic2019"
+    }
+}

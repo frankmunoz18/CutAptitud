@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Si usas, modificas o redistribuyes este software, por favor cítalo con estos metadatos. / If you use, modify or redistribute this software, please cite it using these metadata."
+type: software
+title: "CutAptitud: Add-In para ArcGIS Pro para el recorte de polígonos de interés con zonificaciones de aptitud y frontera agrícola"
+authors:
+  - given-names: "Juan Mateo"
+    family-names: "Aristizabal Henao"
+    affiliation: "Universidad Distrital Francisco José de Caldas"
+  - given-names: "Frank Stiven"
+    family-names: "Muñoz Duitama"
+    affiliation: "Universidad Distrital Francisco José de Caldas"
+version: "1.0"
+date-released: "2024-04-13"
+repository-code: "https://github.com/frankmunoz18/CutAptitud"
+license: MIT
+abstract: "Add-In para ArcGIS Pro (C#, WPF, MVVM, ArcGIS Pro SDK for .NET) que recorta un polígono de interés contra las capas de Zonificación de Aptitud y Frontera Agrícola de la UPRA (Colombia) y guarda los recortes, con su área en hectáreas, en una geodatabase de salida."
+keywords:
+  - "ArcGIS Pro"
+  - "ArcGIS Pro SDK"
+  - "add-in"
+  - "UPRA"
+  - "frontera agrícola"
+  - "zonificación de aptitud"
+  - "SIG"
+  - "Colombia"
+references:
+  - type: thesis
+    title: "CutAptitud: Add-In en ArcGIS Pro para el recorte de polígonos de interés con zonificaciones de aptitud y frontera agrícola"
+    authors:
+      - given-names: "Juan Mateo"
+        family-names: "Aristizabal Henao"
+      - given-names: "Frank Stiven"
+        family-names: "Muñoz Duitama"
+    thesis-type: "Monografía, Especialización en Sistemas de Información Geográfica"
+    institution:
+      name: "Universidad Distrital Francisco José de Caldas"
+      city: "Bogotá D.C."
+      country: CO
+    year: 2024

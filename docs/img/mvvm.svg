@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Patrón MVVM en CutAptitud. Elaboración propia, adaptado de Kaiser (2021).
+     Fuente editable de docs/img/mvvm.png. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="480" viewBox="0 0 1400 480">
+  <rect x="0" y="0" width="1400" height="480" fill="#ffffff"/>
+
+  <!-- Título -->
+  <text x="700" y="42" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222222" text-anchor="middle">CutAptitud: patrón Modelo-Vista-VistaModelo (MVVM)</text>
+
+  <!-- ===================== Cajas ===================== -->
+  <!-- Vista -->
+  <rect x="30" y="110" width="280" height="300" rx="4" fill="#ffffff" stroke="#8DB33A" stroke-width="4"/>
+  <text x="170" y="150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222222" text-anchor="middle">Vista</text>
+  <text x="170" y="176" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#222222" text-anchor="middle">(XAML · WPF)</text>
+  <line x1="50" y1="192" x2="290" y2="192" stroke="#C9DDA3" stroke-width="2"/>
+  <text x="170" y="222" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">Views/Window.xaml</text>
+  <text x="170" y="244" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">Views/Window.xaml.cs</text>
+  <text x="170" y="266" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">Views/ShowWindow.cs</text>
+  <text x="170" y="304" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">Ventana ProWindow: desplegable,</text>
+  <text x="170" y="324" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">casillas y botones. El code-behind</text>
+  <text x="170" y="344" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">llena el desplegable con las capas</text>
+  <text x="170" y="364" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">de polígonos del mapa activo.</text>
+
+  <!-- VistaModelo -->
+  <rect x="560" y="110" width="280" height="300" rx="4" fill="#ffffff" stroke="#8DB33A" stroke-width="4"/>
+  <text x="700" y="150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222222" text-anchor="middle">VistaModelo</text>
+  <text x="700" y="176" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#222222" text-anchor="middle">(Lógica de negocio)</text>
+  <line x1="580" y1="192" x2="820" y2="192" stroke="#C9DDA3" stroke-width="2"/>
+  <text x="700" y="222" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">ViewModels/</text>
+  <text x="700" y="244" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">CortarViewModels.cs</text>
+  <text x="700" y="266" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">class CortarViewModel</text>
+  <text x="700" y="304" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">Comandos y propiedades enlazadas,</text>
+  <text x="700" y="324" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">lectura del JSON, creación de</text>
+  <text x="700" y="344" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">Feature Classes y recortes</text>
+  <text x="700" y="364" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">(QueuedTask + EditOperation).</text>
+
+  <!-- Modelo -->
+  <rect x="1090" y="110" width="280" height="300" rx="4" fill="#ffffff" stroke="#8DB33A" stroke-width="4"/>
+  <text x="1230" y="150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222222" text-anchor="middle">Modelo</text>
+  <text x="1230" y="176" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#222222" text-anchor="middle">(Datos)</text>
+  <line x1="1110" y1="192" x2="1350" y2="192" stroke="#C9DDA3" stroke-width="2"/>
+  <text x="1230" y="222" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">ArchivoPrueba.json</text>
+  <text x="1230" y="244" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">prueba.cs (Rootobject)</text>
+  <text x="1230" y="266" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1F4E79" text-anchor="middle">*.gdb (UPRA y salida)</text>
+  <text x="1230" y="304" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">Rutas de las capas por grupo,</text>
+  <text x="1230" y="324" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">capas de Zonificación y Frontera</text>
+  <text x="1230" y="344" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">Agrícola, y GDB donde se</text>
+  <text x="1230" y="364" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#555555" text-anchor="middle">guardan los resultados.</text>
+
+  <!-- ============ Vista <-> VistaModelo ============ -->
+  <text x="435" y="100" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Vinculación de datos</text>
+
+  <!-- Comandos: Vista -> VistaModelo -->
+  <text x="435" y="166" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Comandos</text>
+  <line x1="322" y1="178" x2="536" y2="178" stroke="#333333" stroke-width="3"/>
+  <polygon points="548,178 534,171 534,185" fill="#333333"/>
+  <text x="435" y="198" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">generar_recorte,</text>
+  <text x="435" y="214" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">guardar_resultado</text>
+
+  <!-- Notificación: VistaModelo -> Vista -->
+  <text x="435" y="242" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Notificación</text>
+  <line x1="334" y1="254" x2="548" y2="254" stroke="#333333" stroke-width="3"/>
+  <polygon points="322,254 336,247 336,261" fill="#333333"/>
+  <text x="435" y="274" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">PropertyChanged</text>
+
+  <!-- Datos: doble sentido -->
+  <text x="435" y="318" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Datos (TwoWay)</text>
+  <line x1="334" y1="330" x2="536" y2="330" stroke="#333333" stroke-width="3"/>
+  <polygon points="322,330 336,323 336,337" fill="#333333"/>
+  <polygon points="548,330 534,323 534,337" fill="#333333"/>
+  <text x="435" y="350" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">ruta_gdb_salida, *Checked,</text>
+  <text x="435" y="366" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">SelectedPolygonUri</text>
+
+  <!-- ============ VistaModelo <-> Modelo ============ -->
+  <text x="965" y="100" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">ArcGIS Pro SDK for .NET</text>
+
+  <!-- Leer rutas -->
+  <text x="965" y="166" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Leer rutas</text>
+  <line x1="852" y1="178" x2="1066" y2="178" stroke="#333333" stroke-width="3"/>
+  <polygon points="1078,178 1064,171 1064,185" fill="#333333"/>
+  <text x="965" y="198" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">leer_json(), Newtonsoft.Json</text>
+
+  <!-- Crear / actualizar -->
+  <text x="965" y="242" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Crear, actualizar</text>
+  <line x1="852" y1="254" x2="1066" y2="254" stroke="#333333" stroke-width="3"/>
+  <polygon points="1078,254 1064,247 1064,261" fill="#333333"/>
+  <text x="965" y="274" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">SchemaBuilder, EditOperation</text>
+
+  <!-- Datos y geometrías -->
+  <text x="965" y="318" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Datos y geometrías</text>
+  <line x1="864" y1="330" x2="1078" y2="330" stroke="#333333" stroke-width="3"/>
+  <polygon points="852,330 866,323 866,337" fill="#333333"/>
+  <text x="965" y="350" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">FeatureClass, RowCursor,</text>
+  <text x="965" y="366" font-family="Consolas, Courier New, monospace" font-size="12" fill="#555555" text-anchor="middle">GeometryEngine</text>
+
+  <!-- Nota inferior -->
+  <text x="700" y="452" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#555555" text-anchor="middle">La Vista se conecta con la VistaModelo en Window.xaml.cs mediante DataContext = new CortarViewModel().</text>
+</svg>

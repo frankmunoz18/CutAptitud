@@ -1,0 +1,41 @@
+﻿using ArcGIS.Core.CIM;
+using ArcGIS.Core.Data;
+using ArcGIS.Core.Geometry;
+using ArcGIS.Desktop.Catalog;
+using ArcGIS.Desktop.Core;
+using ArcGIS.Desktop.Editing;
+using ArcGIS.Desktop.Extensions;
+using ArcGIS.Desktop.Framework;
+using ArcGIS.Desktop.Framework.Contracts;
+using ArcGIS.Desktop.Framework.Dialogs;
+using ArcGIS.Desktop.Framework.Threading.Tasks;
+using ArcGIS.Desktop.Layouts;
+using ArcGIS.Desktop.Mapping;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace cutapitud_2.Views
+{
+    internal class ShowWindow : Button
+    {
+
+        private Window _window = null;
+
+        protected override void OnClick()
+        {
+            //already open?
+            if (_window != null)
+                return;
+            _window = new Window();
+            _window.Owner = FrameworkApplication.Current.MainWindow;
+            _window.Closed += (o, e) => { _window = null; };
+            _window.Show();
+            //uncomment for modal
+            //_window.ShowDialog();
+        }
+
+    }
+}
